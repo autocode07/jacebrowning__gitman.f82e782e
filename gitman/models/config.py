@@ -66,8 +66,6 @@ class Config:
             return self.path  # type: ignore
         if name == "__log__":
             return self.log_path
-        if name:
-            return os.path.normpath(os.path.join(base, name))
         return base
 
     def install_dependencies(
