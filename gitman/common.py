@@ -57,15 +57,11 @@ def configure_logging(count=0):
     if count == -1:
         level = settings.QUIET_LOGGING_LEVEL
         default_format = settings.DEFAULT_LOGGING_FORMAT
-        verbose_format = settings.LEVELED_LOGGING_FORMAT
     elif count == 0:
         level = settings.DEFAULT_LOGGING_LEVEL
-        default_format = settings.DEFAULT_LOGGING_FORMAT
         verbose_format = settings.LEVELED_LOGGING_FORMAT
     elif count == 1:
-        level = settings.VERBOSE_LOGGING_LEVEL
         default_format = settings.VERBOSE_LOGGING_FORMAT
-        verbose_format = settings.VERBOSE_LOGGING_FORMAT
     elif count == 2:
         level = settings.VERBOSE2_LOGGING_LEVEL
         default_format = settings.VERBOSE_LOGGING_FORMAT
@@ -75,7 +71,6 @@ def configure_logging(count=0):
         default_format = settings.VERBOSE2_LOGGING_FORMAT
         verbose_format = settings.VERBOSE2_LOGGING_FORMAT
     else:
-        level = settings.VERBOSE2_LOGGING_LEVEL - 1
         default_format = settings.VERBOSE2_LOGGING_FORMAT
         verbose_format = settings.VERBOSE2_LOGGING_FORMAT
 
